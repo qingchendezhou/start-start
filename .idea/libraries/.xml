@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="长城贴砖">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/长城贴砖-双墙试玩.zip!/" />
+      <root url="jar://$PROJECT_DIR$/长城贴砖-虎山试玩.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>%TITLE%</title>
+<meta name="theme-color" content="#10101c">
+<link rel="icon" href="data:,">
+<style>%CSS%</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div id="brand"></div>
+<div id="tools"></div>
+</header>
+<main id="lobby"></main>
+<main id="game" hidden>
+<section id="scene">
+ <div id="world">
+  <canvas id="view" width="1200" height="810" aria-label="游戏场景"></canvas>
+  <div id="stats"></div>
+  <div id="toast"></div>
+  <div id="veil" hidden></div>
+ </div>
+ <div id="hint"></div>
+</section>
+<aside id="console"></aside>
+</main>
+<footer></footer>
+</div>
+<dialog id="modal"></dialog>
+<script>
+'use strict';
+%SCRIPT%
+</script>
+</body></html>
